@@ -22,10 +22,10 @@ blocks:
     text: "Coding per bambini e ragazzi dai 7 ai 14 anni al Blink HUB: Scratch, micro:bit, Luanti e Python, con l'aiuto di mentor volontari."
     url: /code-club/
     link_text: "Scopri il Code Club"
-  - title: "Fedora 45 Release Party"
-    text: "Giovedì 5 novembre alle 18:00 al Blink HUB l'incontro mensile è dedicato a Fedora 45: novità, installazione dal vivo e supporto per provarla sul tuo PC."
-    url: /fedora-45/
-    link_text: "Scopri l'evento"
+  - title: "Incontro mensile di dicembre"
+    text: "Giovedì 3 dicembre alle 18:00 al Blink HUB: chiacchierata libera, aiuto reciproco e proposte per i prossimi eventi. Aperto a tutti!"
+    url: /eventi/
+    link_text: "Vedi tutti gli eventi"
 ---
 
 Sulmona LUG è un gruppo di appassionati di **Linux** e **software libero** che si ritrova

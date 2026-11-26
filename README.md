@@ -20,7 +20,8 @@ Il sito sarà disponibile su <http://localhost:4000>.
 - `_layouts/`, `_includes/` — template della pagina
 - `assets/css/style.scss` — foglio di stile
 - `_data/eventi.yml` — elenco degli eventi mostrati in [Eventi](/eventi/)
-- `*.md` in root — pagine del sito (una per sezione: chi-siamo, eventi, partecipa, faq, contatti)
+- `*.md` in root — pagine del sito (una per sezione: chi-siamo, partecipa, faq, contatti)
+- `eventi/` — pagina Eventi (`index.md`) e pagine dei singoli eventi (Linux Day, Fedora, ...)
 
 ## Pubblicazione
 
